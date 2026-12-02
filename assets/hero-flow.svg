@@ -1,8 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="306" viewBox="0 0 1080 306" fill="none">
   <defs>
-    <radialGradient id="studio" cx="0" cy="0" r="1" gradientTransform="translate(540 125) scale(510 215)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#fff"/><stop offset="1" stop-color="#f5f5f7"/>
-    </radialGradient>
     <linearGradient id="edge" x1="260" y1="100" x2="810" y2="270" gradientUnits="userSpaceOnUse">
       <stop stop-color="#fff"/><stop offset=".46" stop-color="#d7dce4"/><stop offset="1" stop-color="#b0b7c4"/>
     </linearGradient>
@@ -19,7 +16,6 @@
       <feGaussianBlur stdDeviation="12"/>
     </filter>
   </defs>
-  <path fill="url(#studio)" d="M0 0h1080v306H0z"/>
   <g fill="#243754" opacity=".15" filter="url(#shadow)">
     <ellipse cx="315" cy="224" rx="118" ry="19"/><ellipse cx="543" cy="240" rx="130" ry="24"/><ellipse cx="782" cy="214" rx="110" ry="18"/>
   </g>
